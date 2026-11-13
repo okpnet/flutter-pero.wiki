@@ -1,8 +1,8 @@
 # PERO wiki
 
-ER図を描いて、そのまま SQL にする Windows デスクトップアプリ **PERO** のドキュメントです。
+ER図を描いて、そのまま SQL にする Windows デスクトップアプリ **PERO**(現在のバージョン: **0.3.0**)のドキュメントです。
 
-- [使い方](使い方) — 画面、キャンバスの操作、SQL の生成、ポストファイル、テーマ、ショートカットなど
+- [使い方](使い方) — 画面、キャンバスの操作、検索、SQL の生成、ポストファイル、テーマ、ショートカットなど
 - [リポジトリの README](https://github.com/okpnet/flutter-pero#readme) — 概要、入手方法、開発の始め方
 - [Releases](https://github.com/okpnet/flutter-pero/releases) — zip とインストーラー
 
